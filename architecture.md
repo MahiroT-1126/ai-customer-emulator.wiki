@@ -22,3 +22,6 @@ AWSは従量課金制なので、使えば使うほど、性能を盛れば盛�
 
 AWS CloudFrontはAWSが提供しているCDNサービスであり、DDoS攻撃による影響を回避できる（参照：[AWS公式](https://aws.amazon.com/jp/blogs/news/improve-your-website-availability-with-amazon-cloudfront/)）反面、コストが膨らみがちです（参考：[AWSのコスト削減を試した話](https://engineering.nifty.co.jp/blog/23186)）。なので、ここは本来もう少し慎重に行うべきであるとは思います。
 
+## フロントエンドサーバーの選定
+
+ALBの背後に置くフロントエンドサーバーはAWS Fargateを採用しました。理由は、「継続的にモニタリングするなどの保守・運用をなるべくしたくない」「小規模webアプリケーションであるため、コスト最適を自動でやってくれる方が嬉しい」「」
